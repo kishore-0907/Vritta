@@ -1,0 +1,16 @@
+{
+  "name": "Vritta",
+  "short_name": "Vritta",
+  "description": "We don't just collect history. We verify it, prove where it came from, and send the patient home understanding the plan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

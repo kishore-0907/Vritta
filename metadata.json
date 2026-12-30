@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix SahayAI – Patient Case-Taking Software",
+  "description": "Smart India Hackathon 2026 (SIH26047) AI-based pre-consultation case-taking system for Ministry of Ayush with multilingual voice interview, document OCR, memory timeline, and doctor clinical summary.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
